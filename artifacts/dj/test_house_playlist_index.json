@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-04-09T23:17:13Z",
+  "role": "routed",
+  "playlist_count": 54,
+  "start_index": 40,
+  "stop_index": 45,
+  "records": [
+    {
+      "index": 40,
+      "title": "HandClap",
+      "subtitle": "Fitz and The Tantrums \u2022 Fitz and The Tantrums \u2022 HandClap \u2022 HandClap",
+      "primary_artist": "Fitz and The Tantrums",
+      "url": "https://music.youtube.com/watch?v=5AtkWnBjGBU&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "HandClap Fitz and The Tantrums",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@fitz-and-the-tantrums/handclap",
+        "metrics": {
+          "title": "HandClap",
+          "key": "G\u266f/A\u266d",
+          "duration": "3:13",
+          "bpm": 140,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok"
+      },
+      "local_scan": null
+    },
+    {
+      "index": 41,
+      "title": "Titanium (feat. Sia)",
+      "subtitle": "David Guetta \u2022 David Guetta \u2022 Nothing but the Beat Ultimate \u2022 Nothing but the Beat Ultimate",
+      "primary_artist": "David Guetta",
+      "url": "https://music.youtube.com/watch?v=LRPGqNeav_M&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Titanium (feat. Sia) David Guetta",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@david-guetta/titanium-feat-sia-ltond",
+        "metrics": {
+          "title": "Titanium (feat. Sia)",
+          "key": "C",
+          "duration": "4:05",
+          "bpm": 126,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok"
+      },
+      "local_scan": null
+    },
+    {
+      "index": 42,
+      "title": "Santigold - Disparate Youth (Sam SIlver Remix) [House]",
+      "subtitle": "SAMOGON RECORDS \u2022 SAMOGON RECORDS",
+      "primary_artist": "SAMOGON RECORDS",
+      "url": "https://music.youtube.com/watch?v=yDj8ioSBJ9g&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Santigold - Disparate Youth (Sam SIlver Remix) [House] SAMOGON RECORDS",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@santigold/disparate-youth",
+        "metrics": {
+          "title": "Disparate Youth",
+          "key": "C\u266f/D\u266d",
+          "duration": "4:44",
+          "bpm": 152,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok"
+      },
+      "local_scan": null
+    },
+    {
+      "index": 43,
+      "title": "Stateside + Zara Larsson (feat. Zara Larsson)",
+      "subtitle": "PinkPantheress \u2022 PinkPantheress \u2022 Fancy Some More? \u2022 Fancy Some More?",
+      "primary_artist": "PinkPantheress",
+      "url": "https://music.youtube.com/watch?v=iHsObIWkM-s&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Stateside + Zara Larsson (feat. Zara Larsson) PinkPantheress",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@pinkpantheress/stateside-zara-larsson-vkt1r",
+        "metrics": {
+          "title": "Stateside + Zara Larsson",
+          "key": "F\u266f/G\u266d",
+          "duration": "3:05",
+          "bpm": 123,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok"
+      },
+      "local_scan": null
+    },
+    {
+      "index": 44,
+      "title": "Sweet Nothing (feat. Florence Welch)",
+      "subtitle": "Calvin Harris \u2022 Calvin Harris \u2022 Sweet Nothing \u2022 Sweet Nothing",
+      "primary_artist": "Calvin Harris",
+      "url": "https://music.youtube.com/watch?v=5Bc5rEjwKME&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "status": "error",
+        "error": "HTTP Error 404: Not Found",
+        "query": "Sweet Nothing (feat. Florence Welch)"
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 10.284682,
+        "seconds": 3,
+        "avgRms": 0.19326902945462815,
+        "rmsP95": 0.41862684328317723,
+        "avgCentroidHz": 5567.090554584958,
+        "fluxMean": 8424.19642857143,
+        "bpm": {
+          "bpm": 109.0909090909091,
+          "confidence": 2.685485858126889
+        }
+      }
+    }
+  ],
+  "restored": null
+}

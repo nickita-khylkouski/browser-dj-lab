@@ -1,0 +1,1697 @@
+{
+  "generated_at": "2026-04-09T23:35:19Z",
+  "role": "routed",
+  "playlist_count": 54,
+  "start_index": 0,
+  "stop_index": 54,
+  "records": [
+    {
+      "index": 0,
+      "title": "Katy Perry - Firework (Alesco Remix)",
+      "subtitle": "Alesco \u2022 Alesco",
+      "primary_artist": "Alesco",
+      "url": "https://music.youtube.com/watch?v=LaqoCAQqhI0&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Katy Perry - Firework (Alesco Remix) Alesco",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@katy-perry/firework",
+        "metrics": {
+          "title": "Firework",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "3:48",
+          "bpm": 124,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.336,
+        "title_score": 0.42,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 7.616969,
+        "seconds": 2,
+        "avgRms": 0.04761872553415129,
+        "rmsP95": 0.06334666962182271,
+        "avgCentroidHz": 1612.5756851649614,
+        "fluxMean": 2142.2702702702704,
+        "bpm": {
+          "bpm": 109.0909090909091,
+          "confidence": 1.0911404028267684
+        }
+      }
+    },
+    {
+      "index": 1,
+      "title": "Mi Mi Mi",
+      "subtitle": "Serebro \u2022 Serebro \u2022 Mi Mi Mi \u2022 Mi Mi Mi",
+      "primary_artist": "Serebro",
+      "url": "https://music.youtube.com/watch?v=XUgZiEAAXVI&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Mi Mi Mi Serebro",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@serebro/mi-mi-mi",
+        "metrics": {
+          "title": "Mi Mi Mi",
+          "artist": null,
+          "key": "D",
+          "duration": "3:13",
+          "bpm": 126,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 2,
+      "title": "Say My Name",
+      "subtitle": "David Guetta \u2022 David Guetta \u2022 7 \u2022 7",
+      "primary_artist": "David Guetta",
+      "url": "https://music.youtube.com/watch?v=02KV2gnZ5X0&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Say My Name David Guetta",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@david-guetta/say-my-name-6d2f5b19-311d-462b-973a-e2c12f3ad552",
+        "metrics": {
+          "title": "Say My Name",
+          "artist": null,
+          "key": "A\u266f/B\u266d",
+          "duration": "3:19",
+          "bpm": 95,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 3,
+      "title": "crystallized (feat. In\u00e9z)",
+      "subtitle": "John Summit \u2022 John Summit \u2022 crystallized \u2022 crystallized",
+      "primary_artist": "John Summit",
+      "url": "https://music.youtube.com/watch?v=3c3iAzxzQFw&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "crystallized (feat. In\u00e9z) John Summit",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@john-summit/crystallized-feat-inez-ce4yz",
+        "metrics": {
+          "title": "crystallized (feat. In\u00e9z)",
+          "artist": null,
+          "key": "C\u266f/D\u266d",
+          "duration": "3:38",
+          "bpm": 128,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 4,
+      "title": "The Days (NOTION Remix)",
+      "subtitle": "CHRYSTAL \u2022 CHRYSTAL \u2022 The Days (NOTION Remix) \u2022 The Days (NOTION Remix)",
+      "primary_artist": "CHRYSTAL",
+      "url": "https://music.youtube.com/watch?v=m5brBz2t4Vs&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "The Days (NOTION Remix) CHRYSTAL",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@chrystal/the-days-notion-remix-y5mci",
+        "metrics": {
+          "title": "The Days - NOTION Remix",
+          "artist": null,
+          "key": "F\u266f/G\u266d",
+          "duration": "3:53",
+          "bpm": 138,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 5,
+      "title": "Stereo Love",
+      "subtitle": "Edward Maya feat. Jigulina, Vika \u2022 Edward Maya feat. Jigulina, Vika \u2022 The Stereo Love Show \u2022 The Stereo Love Show",
+      "primary_artist": "Edward Maya feat. Jigulina, Vika",
+      "url": "https://music.youtube.com/watch?v=3wHyz7uUAO4&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Stereo Love Edward Maya feat. Jigulina, Vika",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@edward-maya/stereo-love---radio-edit",
+        "metrics": {
+          "title": "Stereo Love",
+          "artist": null,
+          "key": "A",
+          "duration": "3:05",
+          "bpm": 127,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 6,
+      "title": "I Need Your Love (feat. Ellie Goulding)",
+      "subtitle": "Calvin Harris \u2022 Calvin Harris \u2022 Halcyon Nights \u2022 Halcyon Nights",
+      "primary_artist": "Calvin Harris",
+      "url": "https://music.youtube.com/watch?v=e3atZ1OXfHU&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "I Need Your Love (feat. Ellie Goulding) Calvin Harris",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@calvin-harris/i-need-your-love-feat-ellie-goulding",
+        "metrics": {
+          "title": "I Need Your Love (feat. Ellie Goulding)",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "3:55",
+          "bpm": 125,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 7,
+      "title": "Solo (feat. Demi Lovato)",
+      "subtitle": "Clean Bandit \u2022 Clean Bandit \u2022 Solo \u2022 Solo",
+      "primary_artist": "Clean Bandit",
+      "url": "https://music.youtube.com/watch?v=GvdKeZO8IzM&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Solo (feat. Demi Lovato) Clean Bandit",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@clean-bandit/solo-feat-demi-lovato",
+        "metrics": {
+          "title": "Solo (feat. Demi Lovato)",
+          "artist": null,
+          "key": "B",
+          "duration": "3:43",
+          "bpm": 105,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 8,
+      "title": "Solo [Seeb Remix] (feat. Demi Lovato)",
+      "subtitle": "Clean Bandit \u2022 Clean Bandit \u2022 Solo (Seeb Remix) \u2022 Solo (Seeb Remix)",
+      "primary_artist": "Clean Bandit",
+      "url": "https://music.youtube.com/watch?v=LFtj3IaGfkU&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Solo [Seeb Remix] (feat. Demi Lovato) Clean Bandit",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@clean-bandit/solo-feat-demi-lovato---seeb-remix",
+        "metrics": {
+          "title": "Solo (feat. Demi Lovato) - Seeb Remix",
+          "artist": null,
+          "key": "B",
+          "duration": "3:14",
+          "bpm": 116,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.6222,
+        "title_score": 0.7778,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 7.869003,
+        "seconds": 2,
+        "avgRms": 0.155041974058197,
+        "rmsP95": 0.27466984109261255,
+        "avgCentroidHz": 5765.894105790205,
+        "fluxMean": 11429.324324324325,
+        "bpm": {
+          "bpm": 120,
+          "confidence": 2.346676515194734
+        }
+      }
+    },
+    {
+      "index": 9,
+      "title": "Shut Up And Drive",
+      "subtitle": "Rihanna \u2022 Rihanna \u2022 Good Girl Gone Bad \u2022 Good Girl Gone Bad",
+      "primary_artist": "Rihanna",
+      "url": "https://music.youtube.com/watch?v=W-dVPdwVetU&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Shut Up And Drive Rihanna",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@rihanna/shut-up-and-drive",
+        "metrics": {
+          "title": "Shut Up And Drive",
+          "artist": null,
+          "key": "C\u266f/D\u266d",
+          "duration": "3:32",
+          "bpm": 133,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 10,
+      "title": "How Deep Is Your Love",
+      "subtitle": "Calvin Harris & Disciples \u2022 Calvin Harris \u2022 Disciples \u2022 How Deep Is Your Love \u2022 How Deep Is Your Love",
+      "primary_artist": "Calvin Harris & Disciples",
+      "url": "https://music.youtube.com/watch?v=o2eD7WNYqfQ&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "How Deep Is Your Love Calvin Harris & Disciples",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@calvin-harris/how-deep-is-your-love-5b9ae75a-b216-4ade-ae95-f12bc3422f9f",
+        "metrics": {
+          "title": "How Deep Is Your Love",
+          "artist": null,
+          "key": "B",
+          "duration": "3:32",
+          "bpm": 122,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 11,
+      "title": "Glad You Came",
+      "subtitle": "The Wanted \u2022 The Wanted \u2022 The Wanted (Special Edition) \u2022 The Wanted (Special Edition)",
+      "primary_artist": "The Wanted",
+      "url": "https://music.youtube.com/watch?v=XsMvL1uvl_o&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Glad You Came The Wanted",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@the-wanted/glad-you-came-d39f1b31-ce15-4731-b4c7-f9cc0f0ad76e",
+        "metrics": {
+          "title": "Glad You Came",
+          "artist": null,
+          "key": "G",
+          "duration": "3:18",
+          "bpm": 127,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 12,
+      "title": "Let's Be Friends",
+      "subtitle": "Emily Osment \u2022 Emily Osment \u2022 Fight Or Flight (Bonus Track Version) \u2022 Fight Or Flight (Bonus Track Version)",
+      "primary_artist": "Emily Osment",
+      "url": "https://music.youtube.com/watch?v=Q9s6vyrw-9o&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Let's Be Friends Emily Osment",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@emily-osment/let-s-be-friends",
+        "metrics": {
+          "title": "Let's Be Friends",
+          "artist": null,
+          "key": "E",
+          "duration": "3:01",
+          "bpm": 124,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 13,
+      "title": "Ex's And Oh's (hardstyle) Slowed+Reverb",
+      "subtitle": "Mazuuu \u2022 Mazuuu",
+      "primary_artist": "Mazuuu",
+      "url": "https://music.youtube.com/watch?v=r9c6Zf4z_04&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Ex's And Oh's (hardstyle) Slowed+Reverb Mazuuu",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@prodarvee/exs-ohs-hardstyle-slowed-dgn25",
+        "metrics": {
+          "title": "Ex's & Oh's Hardstyle - Slowed",
+          "artist": null,
+          "key": "F",
+          "duration": "2:04",
+          "bpm": 162,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.7115,
+        "title_score": 0.8894,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 9.907476,
+        "seconds": 2,
+        "avgRms": 0.12432155500838468,
+        "rmsP95": 0.20578763749617549,
+        "avgCentroidHz": 5580.463507120761,
+        "fluxMean": 8161.972972972973,
+        "bpm": {
+          "bpm": 133.33333333333334,
+          "confidence": 4.433719647535616
+        }
+      }
+    },
+    {
+      "index": 14,
+      "title": "Ex's & Oh's",
+      "subtitle": "Elle King \u2022 Elle King \u2022 Love Stuff \u2022 Love Stuff",
+      "primary_artist": "Elle King",
+      "url": "https://music.youtube.com/watch?v=QyeT_pAPgwg&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Ex's & Oh's Elle King",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@elle-king/ex-s-oh-s",
+        "metrics": {
+          "title": "Ex's & Oh's",
+          "artist": null,
+          "key": "G",
+          "duration": "3:22",
+          "bpm": 140,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 15,
+      "title": "nobody\u2019s business (sped up) ~ rihanna",
+      "subtitle": "iiluvsua \u2022 iiluvsua",
+      "primary_artist": "iiluvsua",
+      "url": "https://music.youtube.com/watch?v=R7i78VUd4B0&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "nobody\u2019s business (sped up) ~ rihanna iiluvsua",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@rihanna/nobody-s-business-568ab431-0302-4bff-abc8-2f8f2bfc2d9e",
+        "metrics": {
+          "title": "Nobody's Business",
+          "artist": null,
+          "key": "C\u266f/D\u266d",
+          "duration": "3:36",
+          "bpm": 109,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.4935,
+        "title_score": 0.6169,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 12.023645,
+        "seconds": 2,
+        "avgRms": 0.07438682899948487,
+        "rmsP95": 0.15999399657056856,
+        "avgCentroidHz": 3819.7098100020307,
+        "fluxMean": 8044.972972972973,
+        "bpm": {
+          "bpm": 100,
+          "confidence": 1.7533047601851273
+        }
+      }
+    },
+    {
+      "index": 16,
+      "title": "White Tiger (Cat Carpenters Remix)",
+      "subtitle": "Izzy Bizu \u2022 Izzy Bizu \u2022 White Tiger (Cat Carpenters Remix) \u2022 White Tiger (Cat Carpenters Remix)",
+      "primary_artist": "Izzy Bizu",
+      "url": "https://music.youtube.com/watch?v=JGGZkJ-sCjI&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "White Tiger (Cat Carpenters Remix) Izzy Bizu",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@izzy-bizu/white-tiger---cat-carpenters-remix",
+        "metrics": {
+          "title": "White Tiger - Cat Carpenters Remix",
+          "artist": null,
+          "key": "D",
+          "duration": "2:45",
+          "bpm": 124,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 17,
+      "title": "You Right",
+      "subtitle": "Doja Cat & The Weeknd \u2022 Doja Cat \u2022 The Weeknd \u2022 Planet Her \u2022 Planet Her",
+      "primary_artist": "Doja Cat & The Weeknd",
+      "url": "https://music.youtube.com/watch?v=fdrjPRnTYC0&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "You Right Doja Cat & The Weeknd",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@doja-cat/you-right-M37Gx25sJK",
+        "metrics": {
+          "title": "You Right",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "3:06",
+          "bpm": 129,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 18,
+      "title": "Don\u2019t Close Your Eyes",
+      "subtitle": "SMOKES \u2022 SMOKES \u2022 Don\u2019t Close Your Eyes \u2022 Don\u2019t Close Your Eyes",
+      "primary_artist": "SMOKES",
+      "url": "https://music.youtube.com/watch?v=lhr32HDIxs4&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Don\u2019t Close Your Eyes SMOKES",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@smokes/dont-close-your-eyes-mseze",
+        "metrics": {
+          "title": "Don\u2019t Close Your Eyes",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "2:57",
+          "bpm": 132,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 19,
+      "title": "Sweet Disposition (John Summit & Silver Panda Remix)",
+      "subtitle": "The Temper Trap \u2022 The Temper Trap \u2022 Sweet Disposition (John Summit & Silver Panda Remix) \u2022 Sweet Disposition (John Summit & Silver Panda Remix)",
+      "primary_artist": "The Temper Trap",
+      "url": "https://music.youtube.com/watch?v=1eTaSkHRnFI&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Sweet Disposition (John Summit & Silver Panda Remix) The Temper Trap",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@the-temper-trap/sweet-disposition-john-summit-silver-panda-remix-pu8yg",
+        "metrics": {
+          "title": "Sweet Disposition - John Summit & Silver Panda Remix",
+          "artist": null,
+          "key": "B",
+          "duration": "4:12",
+          "bpm": 126,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 20,
+      "title": "Just The Way You Are",
+      "subtitle": "Milky \u2022 Milky \u2022 Just The Way You Are \u2022 Just The Way You Are",
+      "primary_artist": "Milky",
+      "url": "https://music.youtube.com/watch?v=xlmJZOxb-Nk&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Just The Way You Are Milky",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@milky/just-the-way-you-are-w2bew",
+        "metrics": {
+          "title": "Just The Way You Are",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "3:30",
+          "bpm": 130,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 21,
+      "title": "Saving Up",
+      "subtitle": "Dom Dolla \u2022 Dom Dolla \u2022 Saving Up \u2022 Saving Up",
+      "primary_artist": "Dom Dolla",
+      "url": "https://music.youtube.com/watch?v=JJwhsLkm_II&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Saving Up Dom Dolla",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@dom-dolla/saving-up-9pgwgTxULK",
+        "metrics": {
+          "title": "Saving Up",
+          "artist": null,
+          "key": "D\u266f/E\u266d",
+          "duration": "3:28",
+          "bpm": 130,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 22,
+      "title": "TAKE IT OFF",
+      "subtitle": "FISHER & Aatig \u2022 FISHER \u2022 Aatig \u2022 TAKE IT OFF \u2022 TAKE IT OFF",
+      "primary_artist": "FISHER & Aatig",
+      "url": "https://music.youtube.com/watch?v=KT8UPhY1avk&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "TAKE IT OFF FISHER & Aatig",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@fisher/take-it-off-cy4CmsPyi_",
+        "metrics": {
+          "title": "TAKE IT OFF",
+          "artist": null,
+          "key": "C\u266f/D\u266d",
+          "duration": "3:15",
+          "bpm": 127,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 23,
+      "title": "You Are In My System (Club Mix)",
+      "subtitle": "Kerri Chandler, Dennis Quin & Troy Denari \u2022 Kerri Chandler \u2022 Dennis Quin \u2022 Troy Denari \u2022 You Are In My System \u2022 You Are In My System",
+      "primary_artist": "Kerri Chandler, Dennis Quin & Troy Denari",
+      "url": "https://music.youtube.com/watch?v=ub-x4ZBNwy0&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "You Are In My System (Club Mix) Kerri Chandler, Dennis Quin & Troy Denari",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@kerri-chandler/you-are-in-my-system---club-mix-CCIT3d_W2X",
+        "metrics": {
+          "title": "You Are In My System - Club Mix",
+          "artist": null,
+          "key": "D\u266f/E\u266d",
+          "duration": "3:06",
+          "bpm": 128,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 24,
+      "title": "Clarity (feat. Foxes)",
+      "subtitle": "Zedd \u2022 Zedd \u2022 Clarity \u2022 Clarity",
+      "primary_artist": "Zedd",
+      "url": "https://music.youtube.com/watch?v=Lur-rvf6A1c&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Clarity (feat. Foxes) Zedd",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@zedd/clarity",
+        "metrics": {
+          "title": "Clarity",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "4:31",
+          "bpm": 128,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.54,
+        "title_score": 0.675,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 9.317242,
+        "seconds": 2,
+        "avgRms": 0.07604257635200852,
+        "rmsP95": 0.10866901283892684,
+        "avgCentroidHz": 3172.514020309291,
+        "fluxMean": 5608.064516129032,
+        "bpm": {
+          "bpm": 133.33333333333334,
+          "confidence": 1.3798692729656434
+        }
+      }
+    },
+    {
+      "index": 25,
+      "title": "Lemin - Back Together",
+      "subtitle": "HOUZ \u2022 HOUZ",
+      "primary_artist": "HOUZ",
+      "url": "https://music.youtube.com/watch?v=ZCXMZhdggHs&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Lemin - Back Together HOUZ",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@recovery-mafia/back-together-c1oqu",
+        "metrics": {
+          "title": "Back Together",
+          "artist": null,
+          "key": "A\u266f/B\u266d",
+          "duration": "6:02",
+          "bpm": 128,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.6317,
+        "title_score": 0.7896,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 5.131723,
+        "seconds": 2,
+        "avgRms": 0.07990381193474051,
+        "rmsP95": 0.19097503515322123,
+        "avgCentroidHz": 3209.712646781183,
+        "fluxMean": 5981.0526315789475,
+        "bpm": {
+          "bpm": 150,
+          "confidence": 1.4276373665795419
+        }
+      }
+    },
+    {
+      "index": 26,
+      "title": "Chasing Highs",
+      "subtitle": "ALMA \u2022 ALMA \u2022 Chasing Highs \u2022 Chasing Highs",
+      "primary_artist": "ALMA",
+      "url": "https://music.youtube.com/watch?v=pV7lEaPkh1c&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Chasing Highs ALMA",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@alma/chasing-highs",
+        "metrics": {
+          "title": "Chasing Highs",
+          "artist": null,
+          "key": "D",
+          "duration": "3:16",
+          "bpm": 112,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 27,
+      "title": "Still into You",
+      "subtitle": "Paramore \u2022 Paramore \u2022 Paramore \u2022 Paramore",
+      "primary_artist": "Paramore",
+      "url": "https://music.youtube.com/watch?v=tv7yHglIDsc&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Still into You Paramore",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@paramore/still-into-you-416550f9-5137-479f-a16a-659804ae4dd3",
+        "metrics": {
+          "title": "Still into You",
+          "artist": null,
+          "key": "F",
+          "duration": "3:36",
+          "bpm": 136,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 28,
+      "title": "Where You Are",
+      "subtitle": "John Summit & HAYLA \u2022 John Summit \u2022 HAYLA \u2022 Where You Are \u2022 Where You Are",
+      "primary_artist": "John Summit & HAYLA",
+      "url": "https://music.youtube.com/watch?v=NXiadwKM-bA&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Where You Are John Summit & HAYLA",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@john-summit/where-you-are-2lJa3bwuDX",
+        "metrics": {
+          "title": "Where You Are",
+          "artist": null,
+          "key": "A",
+          "duration": "3:56",
+          "bpm": 126,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 29,
+      "title": "Baby Keem - Honest (sped up//tiktok remix) (Lyrics)",
+      "subtitle": "DynamicVibes \u2022 DynamicVibes",
+      "primary_artist": "DynamicVibes",
+      "url": "https://music.youtube.com/watch?v=6xnw9dcnUQs&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Baby Keem - Honest (sped up//tiktok remix) (Lyrics) DynamicVibes",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@bloomy-/honest-baby-keem---sped-up--xl9aNjtzA",
+        "metrics": {
+          "title": "Honest (Baby Keem) - Sped Up",
+          "artist": null,
+          "key": "F\u266f/G\u266d",
+          "duration": "1:38",
+          "bpm": 98,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.495,
+        "title_score": 0.6188,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 4.867969,
+        "seconds": 2,
+        "avgRms": 0.22542344377613702,
+        "rmsP95": 0.12363353079457925,
+        "avgCentroidHz": 1650.0754416726224,
+        "fluxMean": 15614,
+        "bpm": null
+      }
+    },
+    {
+      "index": 30,
+      "title": "Bulletproof",
+      "subtitle": "La Roux & Lumarii \u2022 La Roux \u2022 Lumarii \u2022 Bulletproof \u2022 Bulletproof",
+      "primary_artist": "La Roux & Lumarii",
+      "url": "https://music.youtube.com/watch?v=1vzN5h_ba0c&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Bulletproof La Roux & Lumarii",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@la-roux/bulletproof-cj8uz",
+        "metrics": {
+          "title": "Bulletproof",
+          "artist": null,
+          "key": "D\u266f/E\u266d",
+          "duration": "2:54",
+          "bpm": 137,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 31,
+      "title": "SHADOWS",
+      "subtitle": "John Summit & LAVINIA \u2022 John Summit \u2022 LAVINIA \u2022 SHADOWS \u2022 SHADOWS",
+      "primary_artist": "John Summit & LAVINIA",
+      "url": "https://music.youtube.com/watch?v=s92VeOdm5Ec&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "SHADOWS John Summit & LAVINIA",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@john-summit/shadows-wvwab",
+        "metrics": {
+          "title": "SHADOWS",
+          "artist": null,
+          "key": "A\u266f/B\u266d",
+          "duration": "3:22",
+          "bpm": 138,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 32,
+      "title": "Lady Gaga, Yeah Yeah Yeahs, A-Trak - Applause x Heads Will Roll (Adamusic Mashup)",
+      "subtitle": "Adamusic \u2022 Adamusic",
+      "primary_artist": "Adamusic",
+      "url": "https://music.youtube.com/watch?v=1to0uzxw01A&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Lady Gaga, Yeah Yeah Yeahs, A-Trak - Applause x Heads Will Roll (Adamusic Mashup) Adamusic",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@coldaura/applause-x-heads-will-roll-xcfng",
+        "metrics": {
+          "title": "Applause x Heads Will Roll",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "4:26",
+          "bpm": 136,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.4278,
+        "title_score": 0.5347,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 5.242152,
+        "seconds": 2,
+        "avgRms": 0.11555876695034561,
+        "rmsP95": 0.14802462637917993,
+        "avgCentroidHz": 1175.572016714868,
+        "fluxMean": 5168,
+        "bpm": null
+      }
+    },
+    {
+      "index": 33,
+      "title": "DotA (Radio Edit)",
+      "subtitle": "Basshunter \u2022 Basshunter \u2022 LOL <(^^,)> \u2022 LOL <(^^,)>",
+      "primary_artist": "Basshunter",
+      "url": "https://music.youtube.com/watch?v=TuNyDfHKzlk&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "DotA (Radio Edit) Basshunter",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@basshunter/dota---radio-edit-WLUGarE4Fr",
+        "metrics": {
+          "title": "DotA - Radio Edit",
+          "artist": null,
+          "key": "C",
+          "duration": "3:21",
+          "bpm": 140,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 34,
+      "title": "S&M (Dave Aude Club)",
+      "subtitle": "Rihanna \u2022 Rihanna \u2022 S&M (Remixes) \u2022 S&M (Remixes)",
+      "primary_artist": "Rihanna",
+      "url": "https://music.youtube.com/watch?v=MqTB0QAYWZg&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "S&M (Dave Aude Club) Rihanna",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@rihanna/s-m---dave-aude-club-iL1Mnlzofc",
+        "metrics": {
+          "title": "S&M - Dave Aude Club",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "7:29",
+          "bpm": 129,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 35,
+      "title": "You Don't Know Me",
+      "subtitle": "Jax Jones & RAYE \u2022 Jax Jones \u2022 RAYE \u2022 Snacks \u2022 Snacks",
+      "primary_artist": "Jax Jones & RAYE",
+      "url": "https://music.youtube.com/watch?v=IFizIRZ6ya4&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "You Don't Know Me Jax Jones & RAYE",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@jax-jones/you-don-t-know-me---radio-edit-aea3d156-b978-4388-b315-f3a436d15cbd",
+        "metrics": {
+          "title": "You Don't Know Me",
+          "artist": null,
+          "key": "B",
+          "duration": "3:34",
+          "bpm": 124,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 36,
+      "title": "Cool for the Summer",
+      "subtitle": "Demi Lovato \u2022 Demi Lovato \u2022 Confident \u2022 Confident",
+      "primary_artist": "Demi Lovato",
+      "url": "https://music.youtube.com/watch?v=QLj6W87lWII&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Cool for the Summer Demi Lovato",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@demi-lovato/cool-for-the-summer-dc8f9c55-cd04-4b80-a613-23e58902e58c",
+        "metrics": {
+          "title": "Cool for the Summer",
+          "artist": null,
+          "key": "F",
+          "duration": "3:35",
+          "bpm": 114,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 37,
+      "title": "Mr. Saxobeat (Radio Edit)",
+      "subtitle": "Alexandra Stan \u2022 Alexandra Stan \u2022 Mr. Saxobeat \u2022 Mr. Saxobeat",
+      "primary_artist": "Alexandra Stan",
+      "url": "https://music.youtube.com/watch?v=ZRlFg3rDgxQ&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Mr. Saxobeat (Radio Edit) Alexandra Stan",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@alexandra-stan/mr--saxobeat---radio-edit-c_JjqsbpMD",
+        "metrics": {
+          "title": "Mr. Saxobeat - Radio Edit",
+          "artist": null,
+          "key": "B",
+          "duration": "3:15",
+          "bpm": 127,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 38,
+      "title": "Dirty Cash (Money Talks)",
+      "subtitle": "PAWSA & Adventures Of Stevie V \u2022 PAWSA \u2022 Adventures Of Stevie V \u2022 Dirty Cash (Money Talks) \u2022 Dirty Cash (Money Talks)",
+      "primary_artist": "PAWSA & Adventures Of Stevie V",
+      "url": "https://music.youtube.com/watch?v=TQQHZFvh1Bk&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Dirty Cash (Money Talks) PAWSA & Adventures Of Stevie V",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@pawsa/dirty-cash-money-talks-rgojp",
+        "metrics": {
+          "title": "Dirty Cash (Money Talks)",
+          "artist": null,
+          "key": "C",
+          "duration": "3:41",
+          "bpm": 132,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 39,
+      "title": "Alesso - Heroes (we could be) ft.Tove Lo (JJTBEATZ Remix)",
+      "subtitle": "ElitonCarvalhoMusic \u2022 ElitonCarvalhoMusic",
+      "primary_artist": "ElitonCarvalhoMusic",
+      "url": "https://music.youtube.com/watch?v=HX75KhMDvVM&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Alesso - Heroes (we could be) ft.Tove Lo (JJTBEATZ Remix) ElitonCarvalhoMusic",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@alesso/heroes-we-could-be---branchez-remix",
+        "metrics": {
+          "title": "Heroes (we could be) - Branchez Remix",
+          "artist": null,
+          "key": "F",
+          "duration": "3:25",
+          "bpm": 122,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.4971,
+        "title_score": 0.6214,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 4.554831,
+        "seconds": 2,
+        "avgRms": 0.2157849805414392,
+        "rmsP95": 0.43422205105943407,
+        "avgCentroidHz": 5529.263393243758,
+        "fluxMean": 16805.285714285714,
+        "bpm": null
+      }
+    },
+    {
+      "index": 40,
+      "title": "HandClap",
+      "subtitle": "Fitz and The Tantrums \u2022 Fitz and The Tantrums \u2022 HandClap \u2022 HandClap",
+      "primary_artist": "Fitz and The Tantrums",
+      "url": "https://music.youtube.com/watch?v=5AtkWnBjGBU&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "HandClap Fitz and The Tantrums",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@fitz-and-the-tantrums/handclap",
+        "metrics": {
+          "title": "HandClap",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "3:13",
+          "bpm": 140,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 41,
+      "title": "Titanium (feat. Sia)",
+      "subtitle": "David Guetta \u2022 David Guetta \u2022 Nothing but the Beat Ultimate \u2022 Nothing but the Beat Ultimate",
+      "primary_artist": "David Guetta",
+      "url": "https://music.youtube.com/watch?v=LRPGqNeav_M&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Titanium (feat. Sia) David Guetta",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@david-guetta/titanium-feat-sia-ltond",
+        "metrics": {
+          "title": "Titanium (feat. Sia)",
+          "artist": null,
+          "key": "C",
+          "duration": "4:05",
+          "bpm": 126,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 42,
+      "title": "Santigold - Disparate Youth (Sam SIlver Remix) [House]",
+      "subtitle": "SAMOGON RECORDS \u2022 SAMOGON RECORDS",
+      "primary_artist": "SAMOGON RECORDS",
+      "url": "https://music.youtube.com/watch?v=yDj8ioSBJ9g&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Santigold - Disparate Youth (Sam SIlver Remix) [House] SAMOGON RECORDS",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@santigold/disparate-youth",
+        "metrics": {
+          "title": "Disparate Youth",
+          "artist": null,
+          "key": "C\u266f/D\u266d",
+          "duration": "4:44",
+          "bpm": 152,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.3905,
+        "title_score": 0.4881,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 5.22604,
+        "seconds": 2,
+        "avgRms": 0.17904523867220598,
+        "rmsP95": 0.22893614818011215,
+        "avgCentroidHz": 5186.298040735803,
+        "fluxMean": 11158.783783783783,
+        "bpm": {
+          "bpm": 100,
+          "confidence": 2.2972216910675574
+        }
+      }
+    },
+    {
+      "index": 43,
+      "title": "Stateside + Zara Larsson (feat. Zara Larsson)",
+      "subtitle": "PinkPantheress \u2022 PinkPantheress \u2022 Fancy Some More? \u2022 Fancy Some More?",
+      "primary_artist": "PinkPantheress",
+      "url": "https://music.youtube.com/watch?v=iHsObIWkM-s&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Stateside + Zara Larsson (feat. Zara Larsson) PinkPantheress",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@pinkpantheress/stateside-zara-larsson-vkt1r",
+        "metrics": {
+          "title": "Stateside + Zara Larsson",
+          "artist": null,
+          "key": "F\u266f/G\u266d",
+          "duration": "3:05",
+          "bpm": 123,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.7088,
+        "title_score": 0.886,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 4.782789,
+        "seconds": 2,
+        "avgRms": 0.25025298442038396,
+        "rmsP95": 0.4906006715248208,
+        "avgCentroidHz": 6527.019697335485,
+        "fluxMean": 12645.39393939394,
+        "bpm": {
+          "bpm": 100,
+          "confidence": 1.3577892548417902
+        }
+      }
+    },
+    {
+      "index": 44,
+      "title": "Sweet Nothing (feat. Florence Welch)",
+      "subtitle": "Calvin Harris \u2022 Calvin Harris \u2022 Sweet Nothing \u2022 Sweet Nothing",
+      "primary_artist": "Calvin Harris",
+      "url": "https://music.youtube.com/watch?v=5Bc5rEjwKME&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Sweet Nothing (feat. Florence Welch) Calvin Harris",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@calvin-harris/sweet-nothing---diplo-grandtheft-remix",
+        "metrics": {
+          "title": "Sweet Nothing (feat. Florence Welch) - Diplo + Grandtheft Remix",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "5:09",
+          "bpm": 140,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.6321,
+        "title_score": 0.7901,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 5.197465,
+        "seconds": 2,
+        "avgRms": 0.19575323110152784,
+        "rmsP95": 0.3703621749611207,
+        "avgCentroidHz": 5639.1128667142475,
+        "fluxMean": 9261.444444444445,
+        "bpm": {
+          "bpm": 109.0909090909091,
+          "confidence": 1.0976005820079406
+        }
+      }
+    },
+    {
+      "index": 45,
+      "title": "Body (feat. brando)",
+      "subtitle": "Loud Luxury \u2022 Loud Luxury \u2022 Body \u2022 Body",
+      "primary_artist": "Loud Luxury",
+      "url": "https://music.youtube.com/watch?v=ZsKlIzbVeEw&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Body (feat. brando) Loud Luxury",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@loud-luxury/body",
+        "metrics": {
+          "title": "Body",
+          "artist": null,
+          "key": "C\u266f/D\u266d",
+          "duration": "2:43",
+          "bpm": 122,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.4733,
+        "title_score": 0.5917,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 5.32602,
+        "seconds": 2,
+        "avgRms": 0.03722061112722956,
+        "rmsP95": 0.11256762361222941,
+        "avgCentroidHz": 2682.136339881826,
+        "fluxMean": 5570.0526315789475,
+        "bpm": {
+          "bpm": 120,
+          "confidence": 2.035562789678001
+        }
+      }
+    },
+    {
+      "index": 46,
+      "title": "FML",
+      "subtitle": "Arizona Zervas \u2022 Arizona Zervas \u2022 Living Facts \u2022 Living Facts",
+      "primary_artist": "Arizona Zervas",
+      "url": "https://music.youtube.com/watch?v=_KGnMgF3u6A&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "FML Arizona Zervas",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@arizona-zervas/fml-30a61235-cd06-4844-894a-c891f7081c4a",
+        "metrics": {
+          "title": "FML",
+          "artist": null,
+          "key": "F",
+          "duration": "3:43",
+          "bpm": 100,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 47,
+      "title": "Kerri Chandler, Jerome Sydenham   You're In My System Dennis Quin Vocal Mix ft  Troy Denari    IRC14",
+      "subtitle": "S Zmoon \u2022 S Zmoon",
+      "primary_artist": "S Zmoon",
+      "url": "https://music.youtube.com/watch?v=fCocSIdXEZg&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Kerri Chandler, Jerome Sydenham   You're In My System Dennis Quin Vocal Mix ft  Troy Denari    IRC14 S Zmoon",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@toryonthebeat/you-re-in-my-systeme-roZ94lntPI",
+        "metrics": {
+          "title": "You're in My System",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "3:36",
+          "bpm": 125,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.3381,
+        "title_score": 0.4226,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 5.224104,
+        "seconds": 2,
+        "avgRms": 0.013807053336134708,
+        "rmsP95": 0.026235229544596308,
+        "avgCentroidHz": 1298.3208349916129,
+        "fluxMean": 2718.7894736842104,
+        "bpm": {
+          "bpm": 85.71428571428571,
+          "confidence": 1.0429839644984213
+        }
+      }
+    },
+    {
+      "index": 48,
+      "title": "World, Hold On (Children of the Sky) (feat. Steve Edwards)",
+      "subtitle": "Bob Sinclar \u2022 Bob Sinclar \u2022 Western Dream \u2022 Western Dream",
+      "primary_artist": "Bob Sinclar",
+      "url": "https://music.youtube.com/watch?v=Hw2z_MdSf-k&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "World, Hold On (Children of the Sky) (feat. Steve Edwards) Bob Sinclar",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@bob-sinclar/world-hold-on-children-of-the-sky-qbwmy",
+        "metrics": {
+          "title": "World, Hold On (Children of the Sky)",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "6:41",
+          "bpm": 127,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.6678,
+        "title_score": 0.8347,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 16.724075,
+        "seconds": 2,
+        "avgRms": 0.07421935266341975,
+        "rmsP95": 0.15939077282633982,
+        "avgCentroidHz": 6965.9767146268105,
+        "fluxMean": 11879.594594594595,
+        "bpm": {
+          "bpm": 92.3076923076923,
+          "confidence": 1.1004145224058701
+        }
+      }
+    },
+    {
+      "index": 49,
+      "title": "Don't Be so Shy (Filatov & Karas Remix)",
+      "subtitle": "Imany \u2022 Imany \u2022 Sous les jupes des filles (Original Motion Picture Soundtrack / Bonus Track Version) \u2022 Sous les jupes des filles (Original Motion Picture Soundtrack / Bonus Track Version)",
+      "primary_artist": "Imany",
+      "url": "https://music.youtube.com/watch?v=PBtcdTgbcwk&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Don't Be so Shy (Filatov & Karas Remix) Imany",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@imany/dont-be-so-shy-filatov-karas-remix-c4yq0",
+        "metrics": {
+          "title": "Don't Be so Shy - Filatov & Karas Remix",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "3:11",
+          "bpm": 120,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 50,
+      "title": "Lights",
+      "subtitle": "Ellie Goulding \u2022 Ellie Goulding \u2022 An Introduction To Ellie Goulding EP \u2022 An Introduction To Ellie Goulding EP",
+      "primary_artist": "Ellie Goulding",
+      "url": "https://music.youtube.com/watch?v=LPVBLA8Kedk&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Lights Ellie Goulding",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@ellie-goulding/lights",
+        "metrics": {
+          "title": "Lights",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "4:04",
+          "bpm": 120,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 51,
+      "title": "Closure",
+      "subtitle": "Tony 007 \u2022 Tony 007 \u2022 Closure \u2022 Closure",
+      "primary_artist": "Tony 007",
+      "url": "https://music.youtube.com/watch?v=cTfDev9ks9A&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Closure Tony 007",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@tony-007/closure-hvy7f",
+        "metrics": {
+          "title": "Closure",
+          "artist": null,
+          "key": "E",
+          "duration": "1:33",
+          "bpm": 147,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 52,
+      "title": "VYZEE",
+      "subtitle": "SOPHIE \u2022 SOPHIE \u2022 PRODUCT \u2022 PRODUCT",
+      "primary_artist": "SOPHIE",
+      "url": "https://music.youtube.com/watch?v=6lYgPmP7fsk&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "VYZEE SOPHIE",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@sophie/vyzee-04292425-7765-43d2-84ae-8bc441622e5e",
+        "metrics": {
+          "title": "VYZEE",
+          "artist": null,
+          "key": "B",
+          "duration": "3:23",
+          "bpm": 130,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    },
+    {
+      "index": 53,
+      "title": "King",
+      "subtitle": "Olly Alexander (Years & Years) \u2022 Olly Alexander (Years & Years) \u2022 Communion (Deluxe) \u2022 Communion (Deluxe)",
+      "primary_artist": "Olly Alexander (Years & Years)",
+      "url": "https://music.youtube.com/watch?v=UCsrozKOaR4&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "King Olly Alexander (Years & Years)",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@years-years/king",
+        "metrics": {
+          "title": "King",
+          "artist": null,
+          "key": "E",
+          "duration": "3:35",
+          "bpm": 120,
+          "energy_text": null,
+          "danceability_text": "somewhat danceable",
+          "time_signature_beats": 4
+        },
+        "status": "ok",
+        "match_score": 0.8,
+        "title_score": 1.0,
+        "artist_score": 0.0
+      },
+      "local_scan": null
+    }
+  ],
+  "restored": {
+    "role": "routed",
+    "choose": {
+      "ok": true,
+      "selected": {
+        "index": 45,
+        "title": "Body (feat. brando)",
+        "subtitle": "Loud Luxury \u2022 Loud Luxury \u2022 Body \u2022 Body",
+        "url": "https://music.youtube.com/watch?v=ZsKlIzbVeEw&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn"
+      }
+    },
+    "status": {
+      "title": "YouTube Music",
+      "url": "https://music.youtube.com/watch?v=ZsKlIzbVeEw&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "playerBarTitle": "Body (feat. brando)",
+      "playerBarByline": "Loud Luxury \u2022 Body",
+      "mediaCount": 1,
+      "sinkIds": [
+        "aa69125c091ef7907f9eaac54a1f6b6723e3760c2dd138012d861c7b203cf422"
+      ],
+      "currentTime": [
+        3.170201
+      ],
+      "duration": [
+        163
+      ],
+      "paused": [
+        false
+      ],
+      "playbackRate": [
+        1
+      ],
+      "volume": [
+        6.123233995736766e-17
+      ],
+      "muted": [
+        false
+      ],
+      "desired": {
+        "label": "BlackHole 2ch",
+        "sinkId": "aa69125c091ef7907f9eaac54a1f6b6723e3760c2dd138012d861c7b203cf422"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.venv-audio/
+
+# Local audio / stem caches
+artifacts/dj/**/*.wav
+artifacts/dj/**/preview_demucs/
+
+# Runtime files
+*.log
+tmp/

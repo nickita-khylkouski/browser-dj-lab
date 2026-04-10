@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-04-09T23:30:08Z",
+  "role": "routed",
+  "playlist_count": 54,
+  "start_index": 47,
+  "stop_index": 48,
+  "records": [
+    {
+      "index": 47,
+      "title": "Kerri Chandler, Jerome Sydenham   You're In My System Dennis Quin Vocal Mix ft  Troy Denari    IRC14",
+      "subtitle": "S Zmoon \u2022 S Zmoon",
+      "primary_artist": "S Zmoon",
+      "url": "https://music.youtube.com/watch?v=fCocSIdXEZg&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "online": {
+        "query": "Kerri Chandler, Jerome Sydenham   You're In My System Dennis Quin Vocal Mix ft  Troy Denari    IRC14 S Zmoon",
+        "source": "SongBPM",
+        "url": "https://songbpm.com/@toryonthebeat/you-re-in-my-systeme-roZ94lntPI",
+        "metrics": {
+          "title": "You're in My System",
+          "artist": null,
+          "key": "G\u266f/A\u266d",
+          "duration": "3:36",
+          "bpm": 125,
+          "energy_text": null,
+          "danceability_text": "very danceable",
+          "time_signature_beats": 4
+        },
+        "status": "low-confidence",
+        "match_score": 0.3381,
+        "title_score": 0.4226,
+        "artist_score": 0.0
+      },
+      "local_scan": {
+        "ok": true,
+        "title": "YouTube Music",
+        "currentTime": 12.748311,
+        "seconds": 2,
+        "avgRms": 0,
+        "rmsP95": 0,
+        "avgCentroidHz": 0,
+        "fluxMean": 0,
+        "bpm": null
+      }
+    }
+  ],
+  "restored": {
+    "role": "routed",
+    "choose": {
+      "ok": true,
+      "selected": {
+        "index": 42,
+        "title": "Santigold - Disparate Youth (Sam SIlver Remix) [House]",
+        "subtitle": "SAMOGON RECORDS \u2022 SAMOGON RECORDS",
+        "url": "https://music.youtube.com/watch?v=yDj8ioSBJ9g&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn"
+      }
+    },
+    "status": {
+      "title": "Sweet Nothing (feat. Florence Welch) | YouTube Music",
+      "url": "https://music.youtube.com/watch?v=5Bc5rEjwKME&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+      "playerBarTitle": "Sweet Nothing (feat. Florence Welch)",
+      "playerBarByline": "Calvin Harris \u2022 Sweet Nothing",
+      "mediaCount": 1,
+      "sinkIds": [
+        "aa69125c091ef7907f9eaac54a1f6b6723e3760c2dd138012d861c7b203cf422"
+      ],
+      "currentTime": [
+        4.955014
+      ],
+      "duration": [
+        214
+      ],
+      "paused": [
+        false
+      ],
+      "playbackRate": [
+        1
+      ],
+      "volume": [
+        6.123233995736766e-17
+      ],
+      "muted": [
+        false
+      ],
+      "desired": {
+        "label": "BlackHole 2ch",
+        "sinkId": "aa69125c091ef7907f9eaac54a1f6b6723e3760c2dd138012d861c7b203cf422"
+      }
+    }
+  }
+}

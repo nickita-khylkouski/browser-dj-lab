@@ -1,0 +1,161 @@
+{
+  "target_rms": 0.03596406992649846,
+  "telemetry": [
+    {
+      "elapsed": 0.957,
+      "progress": 0.0,
+      "from_volume": 1.0,
+      "to_volume": 0.0,
+      "from_rms": 0.06797175577184618,
+      "to_rms": 0.0,
+      "combined_rms": 0.06797175577184618,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.4175000000000002,
+      "low_gain": 0.18
+    },
+    {
+      "elapsed": 2.033,
+      "progress": 0.0833,
+      "from_volume": 1.0,
+      "to_volume": 0.125,
+      "from_rms": 0.037849089184774365,
+      "to_rms": 0.0,
+      "combined_rms": 0.037849089184774365,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.4265,
+      "low_gain": 0.18
+    },
+    {
+      "elapsed": 3.06,
+      "progress": 0.1667,
+      "from_volume": 1.0,
+      "to_volume": 0.25,
+      "from_rms": 0.0,
+      "to_rms": 0.0,
+      "combined_rms": 0.0,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.4355000000000002,
+      "low_gain": 0.18
+    },
+    {
+      "elapsed": 3.977,
+      "progress": 0.25,
+      "from_volume": 1.0,
+      "to_volume": 0.375,
+      "from_rms": 0.08464976910329335,
+      "to_rms": 0.03850532185293493,
+      "combined_rms": 0.09299593120260147,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.4445000000000001,
+      "low_gain": 0.18
+    },
+    {
+      "elapsed": 4.913,
+      "progress": 0.3333,
+      "from_volume": 1.0,
+      "to_volume": 0.5,
+      "from_rms": 0.025497416232753953,
+      "to_rms": 0.012974337698309024,
+      "combined_rms": 0.02860859439497277,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.647,
+      "low_gain": 0.18
+    },
+    {
+      "elapsed": 5.888,
+      "progress": 0.4167,
+      "from_volume": 0.9766,
+      "to_volume": 0.613,
+      "from_rms": 0.08770896468699733,
+      "to_rms": 0.029865329589096084,
+      "combined_rms": 0.09265419795093088,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.4625000000000004,
+      "low_gain": 0.21854166666666663
+    },
+    {
+      "elapsed": 6.773,
+      "progress": 0.5,
+      "from_volume": 0.8594,
+      "to_volume": 0.6781,
+      "from_rms": 0.13091605198956194,
+      "to_rms": 0.06008440777627098,
+      "combined_rms": 0.1440456480646288,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.4715000000000003,
+      "low_gain": 0.41124999999999995
+    },
+    {
+      "elapsed": 7.677,
+      "progress": 0.5833,
+      "from_volume": 0.7422,
+      "to_volume": 0.7432,
+      "from_rms": 0.0,
+      "to_rms": 0.09375430567075094,
+      "combined_rms": 0.09375430567075094,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.4805000000000001,
+      "low_gain": 0.6039583333333334
+    },
+    {
+      "elapsed": 8.587,
+      "progress": 0.6667,
+      "from_volume": 0.625,
+      "to_volume": 0.8083,
+      "from_rms": 0.059796482395844196,
+      "to_rms": 0.09552847688097528,
+      "combined_rms": 0.11270008519125234,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.4895,
+      "low_gain": 0.7966666666666664
+    },
+    {
+      "elapsed": 9.498,
+      "progress": 0.75,
+      "from_volume": 0.4911,
+      "to_volume": 0.8661,
+      "from_rms": 0.061518962031560175,
+      "to_rms": 0.05760633846974412,
+      "combined_rms": 0.08427973019256328,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.215,
+      "low_gain": 0.9285714285714286
+    },
+    {
+      "elapsed": 10.382,
+      "progress": 0.8333,
+      "from_volume": 0.3274,
+      "to_volume": 0.9107,
+      "from_rms": 0.005410590785826056,
+      "to_rms": 0.02641586602179091,
+      "combined_rms": 0.026964281379871283,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.647,
+      "low_gain": 0.9523809523809524
+    },
+    {
+      "elapsed": 11.346,
+      "progress": 0.9167,
+      "from_volume": 0.1637,
+      "to_volume": 0.9554,
+      "from_rms": 0.05082436084315021,
+      "to_rms": 0.00967150368467603,
+      "combined_rms": 0.05173638602219372,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.215,
+      "low_gain": 0.9761904761904763
+    },
+    {
+      "elapsed": 11.934,
+      "progress": 1.0,
+      "from_volume": 0.0,
+      "to_volume": 1.0,
+      "from_rms": 0.07791488179775051,
+      "to_rms": 0.04809864555763497,
+      "combined_rms": 0.09156532373140189,
+      "target_rms": 0.03596406992649846,
+      "router_gain": 1.215,
+      "low_gain": 1.0
+    }
+  ]
+}

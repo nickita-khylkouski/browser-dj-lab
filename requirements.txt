@@ -1,0 +1,9 @@
+librosa
+matplotlib
+mido
+numpy
+scipy
+sounddevice
+soundfile
+websocket-client
+pyusb

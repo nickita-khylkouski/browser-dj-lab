@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-04-10T00:35:32Z",
+  "track": {
+    "title": "Santigold - Disparate Youth (Sam SIlver Remix) [House]",
+    "primary_artist": "SAMOGON RECORDS",
+    "url": "https://music.youtube.com/watch?v=yDj8ioSBJ9g&list=PLJkdY-GZIkG6rpj7LToAfHA1dY77SRQkn",
+    "key": "yDj8ioSBJ9g"
+  },
+  "source_audio": "artifacts/dj/stems/yDj8ioSBJ9g/source.wav",
+  "preview_audio": "artifacts/dj/stems/yDj8ioSBJ9g/source_preview.wav",
+  "stems": {
+    "vocals": "artifacts/dj/stems/yDj8ioSBJ9g/preview_demucs/htdemucs/source_preview/vocals.wav",
+    "drums": "artifacts/dj/stems/yDj8ioSBJ9g/preview_demucs/htdemucs/source_preview/drums.wav",
+    "bass": "artifacts/dj/stems/yDj8ioSBJ9g/preview_demucs/htdemucs/source_preview/bass.wav",
+    "other": "artifacts/dj/stems/yDj8ioSBJ9g/preview_demucs/htdemucs/source_preview/other.wav"
+  },
+  "analysis": {
+    "sample_rate": 44100,
+    "duration_seconds": 48.0,
+    "preview_seconds": 48.0,
+    "window_seconds": 9.6,
+    "hop_seconds": 2.4,
+    "instrumental_entry_seconds": 17.6,
+    "candidates": [
+      {
+        "start_seconds": 17.6,
+        "end_seconds": 27.2,
+        "instrumental_score": 0.7788,
+        "vocals": 0.5244,
+        "drums": 0.458,
+        "bass": 0.9522,
+        "other": 0.8615
+      },
+      {
+        "start_seconds": 12.8,
+        "end_seconds": 22.4,
+        "instrumental_score": 0.7184,
+        "vocals": 0.4837,
+        "drums": 0.3337,
+        "bass": 0.9461,
+        "other": 0.8708
+      },
+      {
+        "start_seconds": 10.4,
+        "end_seconds": 20.0,
+        "instrumental_score": 0.5434,
+        "vocals": 0.5382,
+        "drums": 0.2971,
+        "bass": 0.9596,
+        "other": 0.8492
+      },
+      {
+        "start_seconds": 15.2,
+        "end_seconds": 24.8,
+        "instrumental_score": 0.4872,
+        "vocals": 0.6127,
+        "drums": 0.3938,
+        "bass": 0.9451,
+        "other": 0.8583
+      },
+      {
+        "start_seconds": 20.0,
+        "end_seconds": 29.6,
+        "instrumental_score": 0.424,
+        "vocals": 0.6548,
+        "drums": 0.4799,
+        "bass": 0.8956,
+        "other": 0.8127
+      },
+      {
+        "start_seconds": 8.0,
+        "end_seconds": 17.6,
+        "instrumental_score": 0.3564,
+        "vocals": 0.5905,
+        "drums": 0.2584,
+        "bass": 0.9545,
+        "other": 0.8288
+      },
+      {
+        "start_seconds": 22.4,
+        "end_seconds": 32.0,
+        "instrumental_score": -0.0168,
+        "vocals": 0.7607,
+        "drums": 0.4395,
+        "bass": 0.7666,
+        "other": 0.7597
+      },
+      {
+        "start_seconds": 24.8,
+        "end_seconds": 34.4,
+        "instrumental_score": -0.2382,
+        "vocals": 0.7511,
+        "drums": 0.3652,
+        "bass": 0.5989,
+        "other": 0.7481
+      }
+    ]
+  }
+}
